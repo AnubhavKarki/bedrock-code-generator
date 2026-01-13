@@ -8,10 +8,6 @@ from datetime import datetime
 
 # Function to generate code using Bedrock
 def generate_code_using_bedrock(message:str, language:str) -> str:
-    prompt_text = f"""
-    Human: Write {language} code for the following instructions: {message}
-    Assistant:
-    """
     try:
         bedrock = boto3.client(
             "bedrock-runtime",
